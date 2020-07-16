@@ -22,7 +22,7 @@ This page will explain how the code works for this project.
 [`Js Best Practices`](https://www.w3schools.com/js/js_best_practices.asp)
 [`JS Style guide`](https://www.w3schools.com/js/js_conventions.asp)
 [`break statement`](https://www.w3schools.com/js/js_break.asp)
-[`return`]()
+[`return`](https://www.w3schools.com/jsref/jsref_return.asp)
 ***
 
 The Javascript for this web application contains a $ function that returns the element with the id that is passed to the function. The second function expression isPrime checks to see if a number is prime. This function takes a parameter called prime number, this number is passed as an argument to the isPrime function in the getPrimeNumbers event handler. To determine if a number is prime, the parameter is stored in a variable called number. Then another variable called prime is created with a boolean value of true. Now that the variables are set, a for loop can be used to determine if a number is prime. A prime number has no factors other than one and itself. The for loop is used to test the number variable against each of the possible factors that is less than the value of the number starting with two. If the number has a remainder of zero when compared to the counter than it is not a prime number and the prime variable will be set to false and the `break statement` "jumps out of the loop" and the result is returned using the `ternary operator`. The returned value will depend on whether the prime variable is true or false. If it it is still true then the prime number will be returned otherwise, the prime variable was switched to false because the number was not a prime and the returned value will be zero and stored in the returnedNumber variable of the getPrimeNumbers function.
